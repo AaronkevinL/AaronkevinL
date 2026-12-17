@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Aaron Kevin! 👋
 
-<!--
-**AaronkevinL/AaronkevinL** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.E. CSE – Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm an aspiring AI & ML Engineer passionate about Python programming, Artificial Intelligence, and Machine Learning.
+
+## 🚀 About Me
+- 🎓 B.E. CSE – AI & ML Student
+- 💻 Learning Python Programming
+- 🤖 Interested in AI, ML and Generative AI
+- 🏢 AI Intern at Rasa AI Labs
+- 🌱 Improving my coding and problem-solving skills
+
+## 🛠️ Technical Skills
+- Python
+- Artificial Intelligence
+- Machine Learning
+- HTML
+- CSS
+- SQL
+
+## 📂 My Projects
+- VAC-Project
+- Personal Portfolio Website
+
+## 📫 Connect With Me
+- GitHub: https://github.com/AaronkevinL
+- LinkedIn: www.linkedin.com/in/aaronkevin270926
+
+Thanks for visiting my profile! 😊
